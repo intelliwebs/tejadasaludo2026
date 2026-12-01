@@ -219,17 +219,17 @@ h1 span {
 }
 
 /* Destellos rojos sobre Papá Noel */
-.star-sparkle.st-red1 { --x: 32%; --y: 11%; --size: 20px; --dur: 3.2s; --delay: 0.2s; --fill: #ff3344; --glow: rgba(255,51,68,0.95); } /* Gorro */
-.star-sparkle.st-red2 { --x: 13%; --y: 33%; --size: 18px; --dur: 3.8s; --delay: 1.5s; --fill: #ff3344; --glow: rgba(255,51,68,0.95); } /* Pom-pón / hombro izquierdo */
-.star-sparkle.st-red3 { --x: 18%; --y: 60%; --size: 19px; --dur: 3.5s; --delay: 0.8s; --fill: #ff4d6d; --glow: rgba(255,77,109,0.95); } /* Brazo/traje izquierdo */
-.star-sparkle.st-red4 { --x: 38%; --y: 78%; --size: 21px; --dur: 4.0s; --delay: 2.3s; --fill: #ff3344; --glow: rgba(255,51,68,0.95); } /* Traje inferior */
+.star-sparkle.st-red1 { --x: 32%; --y: 11%; --size: 20px; --dur: 3.2s; --delay: 0.2s; --fill: #ff3344; --glow: rgba(255,51,68,0.95); }
+.star-sparkle.st-red2 { --x: 13%; --y: 33%; --size: 18px; --dur: 3.8s; --delay: 1.5s; --fill: #ff3344; --glow: rgba(255,51,68,0.95); }
+.star-sparkle.st-red3 { --x: 18%; --y: 60%; --size: 19px; --dur: 3.5s; --delay: 0.8s; --fill: #ff4d6d; --glow: rgba(255,77,109,0.95); }
+.star-sparkle.st-red4 { --x: 38%; --y: 78%; --size: 21px; --dur: 4.0s; --delay: 2.3s; --fill: #ff3344; --glow: rgba(255,51,68,0.95); }
 
 /* Destellos plateados, dorados y verde lima sobre el escudo de Tejada */
-.star-sparkle.st-logo1 { --x: 60%; --y: 43%; --size: 22px; --dur: 3.6s; --delay: 0.5s; --fill: #cbf964; --glow: rgba(168,240,70,0.95); } /* Pistola de pintura/auto */
-.star-sparkle.st-logo2 { --x: 52%; --y: 57%; --size: 24px; --dur: 3.9s; --delay: 1.1s; --fill: #ffffff; --glow: rgba(255,255,255,0.95); } /* Letra T (Tejada) */
-.star-sparkle.st-logo3 { --x: 78%; --y: 58%; --size: 23px; --dur: 4.2s; --delay: 1.9s; --fill: #ffffff; --glow: rgba(255,255,255,0.95); } /* Letra A final (Tejada) */
-.star-sparkle.st-logo4 { --x: 66%; --y: 68%; --size: 17px; --dur: 3.4s; --delay: 2.7s; --fill: #e8c982; --glow: rgba(232,201,130,0.9); } /* Chapa y Pintura */
-.star-sparkle.st-logo5 { --x: 65%; --y: 78%; --size: 19px; --dur: 4.1s; --delay: 0.3s; --fill: #a6e236; --glow: rgba(166,226,54,0.95); } /* Borde inferior verde */
+.star-sparkle.st-logo1 { --x: 60%; --y: 43%; --size: 22px; --dur: 3.6s; --delay: 0.5s; --fill: #cbf964; --glow: rgba(168,240,70,0.95); }
+.star-sparkle.st-logo2 { --x: 52%; --y: 57%; --size: 24px; --dur: 3.9s; --delay: 1.1s; --fill: #ffffff; --glow: rgba(255,255,255,0.95); }
+.star-sparkle.st-logo3 { --x: 78%; --y: 58%; --size: 23px; --dur: 4.2s; --delay: 1.9s; --fill: #ffffff; --glow: rgba(255,255,255,0.95); }
+.star-sparkle.st-logo4 { --x: 66%; --y: 68%; --size: 17px; --dur: 3.4s; --delay: 2.7s; --fill: #e8c982; --glow: rgba(232,201,130,0.9); }
+.star-sparkle.st-logo5 { --x: 65%; --y: 78%; --size: 19px; --dur: 4.1s; --delay: 0.3s; --fill: #a6e236; --glow: rgba(166,226,54,0.95); }
 
 @keyframes starTwinkle {
   0%, 100% {
@@ -497,7 +497,7 @@ button.secondary {
 
 <aside class="panel" id="controlPanel" aria-label="Controles de música y nieve">
   <div class="panel-label">♫ Música navideña</div>
-  <div class="music-title">Bobby Helms · Jingle Bell Rock</div>
+  <div class="music-title">Tokyo Drift</div>
   <div class="music-buttons">
     <button class="panel-btn" id="playBtn" type="button">▶ Play</button>
     <button class="panel-btn secondary" id="pauseBtn" type="button">❚❚ Pause</button>
@@ -513,7 +513,7 @@ button.secondary {
   <div class="panel-divider"></div>
 
   <div class="panel-label">❄ Efecto de nieve</div>
-  <button class="panel-btn" id="shakeBtnPanel" type="button" style="width:100%">Activar movimiento</button>
+  <button class="panel-btn" id="shakeBtnPanel" type="button" style="width:100%" aria-pressed="false">❄ Activar movimiento</button>
   <button class="panel-btn secondary" id="snowBtnPanel" type="button" style="width:100%;margin-top:8px">❄ Agitar la esfera</button>
 </aside>
 
@@ -526,7 +526,7 @@ button.secondary {
       <div class="scene" aria-hidden="true">
         <div class="scene-box" id="sceneBox">
           <img class="scene-img" src="https://i.postimg.cc/LsgppB6V/Gemini-Generated-Image-oaxjwtoaxjwtoaxj-1.png" alt="Tejada Chapa y Pintura" loading="eager" decoding="async">
-          
+
           <!-- Destellos Rojos sobre Papá Noel -->
           <span class="star-sparkle st-red1">
             <svg viewBox="0 0 32 32"><path fill="var(--fill)" d="M16 1 C17.6 10.5 21.5 14.4 31 16 C21.5 17.6 17.6 21.5 16 31 C14.4 21.5 10.5 17.6 1 16 C10.5 14.4 14.4 10.5 16 1 Z"/></svg>
@@ -569,7 +569,7 @@ button.secondary {
   <p class="instruction">Agitá suavemente tu teléfono o tocá la esfera y mirá cómo la nieve<br><strong>brilla sobre nuestro taller.</strong></p>
 
   <div class="controls">
-    <button id="shakeBtn" type="button">❄ Activar movimiento</button>
+    <button id="shakeBtn" type="button" aria-pressed="false">❄ Activar movimiento</button>
     <button id="snowBtn" class="secondary" type="button">Agitar la esfera</button>
   </div>
 
@@ -578,7 +578,7 @@ button.secondary {
   <div class="contact-info"><a href="tel:+5493804943279">3804-943279</a> - La Rioja</div>
 </main>
 
-<audio id="christmasAudio" preload="auto" loop playsinline src="https://raw.githack.com/intelliwebs/mp3/main/Bobby%20Helms%20-%20Jingle%20Bell%20Rock%20(Lyrics).mp3"></audio>
+<audio id="christmasAudio" preload="auto" loop playsinline src="https://raw.githack.com/intelliwebs/mp3/main/TokyoDrift.mp3"></audio>
 
 <script>
 (() => {
@@ -593,7 +593,16 @@ button.secondary {
   const shakeBtnPanel = document.getElementById('shakeBtnPanel');
   const snowBtnPanel = document.getElementById('snowBtnPanel');
   let w = 0, h = 0, flakes = [], activeUntil = 0, lastShake = 0, lastMag = 0;
+  let motionEnabled = false, listenerAttached = false;
   const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  function updateMotionButtons() {
+    const label = motionEnabled ? '✓ Movimiento activado (desactivar)' : '❄ Activar movimiento';
+    shakeBtn.textContent = label;
+    shakeBtnPanel.textContent = label;
+    shakeBtn.setAttribute('aria-pressed', String(motionEnabled));
+    shakeBtnPanel.setAttribute('aria-pressed', String(motionEnabled));
+  }
 
   function resize() {
     const rect = globe.getBoundingClientRect();
@@ -653,6 +662,7 @@ button.secondary {
   }
 
   function magnitude(e) {
+    if (!motionEnabled) return;
     const a = e.accelerationIncludingGravity || e.acceleration;
     if (!a) return;
     const mag = Math.sqrt((a.x || 0) ** 2 + (a.y || 0) ** 2 + (a.z || 0) ** 2);
@@ -664,7 +674,22 @@ button.secondary {
     lastMag = mag;
   }
 
-  async function enableMotion() {
+  function disableMotion() {
+    motionEnabled = false;
+    lastMag = 0;
+    if (listenerAttached) {
+      window.removeEventListener('devicemotion', magnitude);
+      listenerAttached = false;
+    }
+    updateMotionButtons();
+    status.textContent = 'Sensor de movimiento desactivado. Podés usar “Agitar la esfera” o tocar la bola.';
+  }
+
+  async function toggleMotion() {
+    if (motionEnabled) {
+      disableMotion();
+      return;
+    }
     try {
       if (typeof DeviceMotionEvent === 'undefined') {
         status.textContent = 'Este dispositivo no informa movimiento. Usá “Agitar la esfera”.';
@@ -677,17 +702,21 @@ button.secondary {
           return;
         }
       }
-      window.addEventListener('devicemotion', magnitude, { passive: true });
-      status.textContent = '¡Movimiento activado! Agitá suavemente tu teléfono para hacer nevar.';
-      shakeBtn.textContent = '✓ Movimiento activado';
-      shakeBtnPanel.textContent = '✓ Movimiento activado';
+      if (!listenerAttached) {
+        window.addEventListener('devicemotion', magnitude, { passive: true });
+        listenerAttached = true;
+      }
+      motionEnabled = true;
+      lastMag = 0;
+      updateMotionButtons();
+      status.textContent = '¡Movimiento activado! Agitá suavemente tu teléfono o tocá el botón de nuevo para desactivarlo.';
     } catch (err) {
       status.textContent = 'No se pudo activar el sensor. Usá el botón “Agitar la esfera”.';
     }
   }
 
-  shakeBtn.addEventListener('click', enableMotion);
-  shakeBtnPanel.addEventListener('click', enableMotion);
+  shakeBtn.addEventListener('click', toggleMotion);
+  shakeBtnPanel.addEventListener('click', toggleMotion);
   snowBtn.addEventListener('click', shake);
   snowBtnPanel.addEventListener('click', shake);
 
